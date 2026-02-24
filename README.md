@@ -1,16 +1,15 @@
-# myapp
+# Jesus Gael Carrasco Avitia 6 J
 
-A new Flutter project.
+Hola Gemini, toma el siguiente código de mi app de Flutter y divídelo en cuatro archivos llamados main.dart, inicio.dart, conocenos.dart y productos.dart. Por favor, entrega el código listo para copiar y pegar en cada archivo, asegurándote de incluir los 'import' necesarios para que se conecten entre sí y añade una breve explicación al principio de cada sección para entender qué parte de la interfaz controla cada archivo.
 
-## Getting Started
+# 3 pantallas web
 
-This project is a starting point for a Flutter application.
+![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)
 
-A few resources to get you started if this is your first Flutter project:
+# 3 pantallas android
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+![alt text](image-3.png)
+![alt text](image-4.png)
+![alt text](image-5.png)
